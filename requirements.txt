@@ -1,0 +1,10 @@
+python-telegram-bot==20.7
+requests==2.31.0
+html2text==2020.1.16
+html2text==2020.1.16
+python-telegram-bot==20.7
+requests==2.31.0
+telegram
+beautifulsoup4
+html2text
+flask
